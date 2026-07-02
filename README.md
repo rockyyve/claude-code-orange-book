@@ -1,4 +1,4 @@
-# Claude Code Orange Book
+# Claude Code Full-Chain Guide
 
 一份面向中文读者的 Claude Code 全链路指南，从基础认知、安装配置、核心能力、标准工作流，到实战案例和附录资料。
 
